@@ -1,0 +1,40 @@
+.destination-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: auto;
+}
+
+.destination-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.description {
+  margin: 20px 0;
+}
+
+.pricing-calculator {
+  margin-top: 20px;
+}
+
+.nights-input {
+  margin-left: 10px;
+  padding: 5px;
+  width: 50px;
+}
+
+.book-button {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #007BFF;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.book-button:hover {
+  background-color: #0056b3;
+}
